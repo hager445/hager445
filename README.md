@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there 👋 I'm Hager
 
-<!--
-**hager445/hager445** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Entry-Level Frontend Developer  
+💻 Passionate about building clean & interactive UI  
+🚀 Currently improving my skills in modern web technologies
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+
+- HTML / CSS  
+- JavaScript  
+- TypeScript  
+- Angular  
+- Tailwind / Bootstrap  
+- React
+- c#
+- SQL
+
+---
+
+## 📌 Featured Projects
+
+🔹 **Portfolio Website**  
+Interactive UI with animations & responsive design  
+
+🔹 **E-Commerce App**  
+Cart system, search, filtering, dynamic UI  
+
+🔹 **E-Commerce Dashboard**  
+Auth system(production ready), still working on
+more features ..
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Angular Patterns  
+- Performance Optimization  
+- Clean Code Practices  
+
+---
+
+✨ Always learning, always building.
