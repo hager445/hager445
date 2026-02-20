@@ -16,7 +16,9 @@
 - React
 - c#
 - SQL
-
+![Angular](https://img.shields.io/badge/Angular-Framework-red)
+![JavaScript](https://img.shields.io/badge/JavaScript-Language-yellow)
+![Frontend](https://img.shields.io/badge/Role-Frontend-blue)
 ---
 
 ## 📌 Featured Projects
